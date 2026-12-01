@@ -1,5 +1,7 @@
 # LaTeX build files
 *.pdf
+# Keep reference readings under version control.
+!readings/**/*.pdf
 *.aux
 *.log
 *.out
